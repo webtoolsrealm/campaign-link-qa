@@ -1,0 +1,17 @@
+# Example: copy to .github/workflows/ in YOUR website's repo.
+# Checks your main ad link every Monday, so a redirect or theme change can't silently break tracking.
+name: Campaign link QA
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 5 * * 1"
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: webtoolsrealm/campaign-link-qa@v1
+        with:
+          url: "https://example.com/landing?utm_source=facebook&utm_medium=paid_social&utm_campaign=spring_sale"
+          fail-under: 70
