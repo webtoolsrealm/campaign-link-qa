@@ -1,0 +1,37 @@
+name: "Campaign Link & Tracking QA"
+description: "Fail the build if an ad or UTM link loses its UTM / gclid / fbclid through redirects, or the landing page loses its tracking tags."
+author: "Web Tools Realm"
+branding:
+  icon: "link"
+  color: "orange"
+inputs:
+  url:
+    description: "Ad / UTM link to check"
+    required: true
+  fail-under:
+    description: "Fail the job if the score is below this number (0-100)"
+    required: false
+    default: "70"
+outputs:
+  score:
+    description: "QA score (0-100)"
+    value: ${{ steps.check.outputs.score }}
+runs:
+  using: "composite"
+  steps:
+    - uses: actions/setup-python@v5
+      with:
+        python-version: "3.12"
+    - id: check
+      shell: bash
+      run: |
+        python3 "${{ github.action_path }}/scripts/campaign_link_qa.py" "${{ inputs.url }}" > report.md || true
+        python3 "${{ github.action_path }}/scripts/campaign_link_qa.py" "${{ inputs.url }}" --format json > report.json || true
+        cat report.md >> "$GITHUB_STEP_SUMMARY"
+        SCORE=$(python3 -c "import json;print(json.load(open('report.json'))['score'])")
+        echo "score=$SCORE" >> "$GITHUB_OUTPUT"
+        echo "Campaign link QA score: $SCORE"
+        if [ "$SCORE" -lt "${{ inputs.fail-under }}" ]; then
+          echo "::error::Score $SCORE is below ${{ inputs.fail-under }}"
+          exit 1
+        fi
