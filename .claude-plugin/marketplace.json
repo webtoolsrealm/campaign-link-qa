@@ -1,0 +1,16 @@
+{
+  "name": "webtoolsrealm-marketing",
+  "description": "Free marketing QA tools by Web Tools Realm: check that ad and UTM links keep their tracking.",
+  "owner": {
+    "name": "Web Tools Realm",
+    "url": "https://webtoolsrealm.com"
+  },
+  "plugins": [
+    {
+      "name": "campaign-link-qa",
+      "source": "./plugin",
+      "description": "Check ad and UTM links before you spend: parameter survival through redirects, landing page tags, UTM naming.",
+      "version": "1.0.0"
+    }
+  ]
+}
