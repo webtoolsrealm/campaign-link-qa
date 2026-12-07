@@ -1,5 +1,7 @@
 # Campaign Link & Tracking QA
 
+[![GitHub Marketplace](https://img.shields.io/badge/Marketplace-Campaign%20Link%20%26%20Tracking%20QA-blue?logo=github)](https://github.com/marketplace/actions/campaign-link-tracking-qa)
+
 **Your ad is live. Is the click actually being tracked?**
 
 One redirect that drops `?utm_source=...` or `gclid`. A landing page that lost its Meta Pixel in the last theme update. `Facebook` in one ad and `facebook` in another. Each one quietly breaks attribution: you keep paying, and your reports say *Direct* or *(not set)*.
