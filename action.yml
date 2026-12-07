@@ -1,5 +1,5 @@
 name: "Campaign Link & Tracking QA"
-description: "Fail the build if an ad or UTM link loses its UTM / gclid / fbclid through redirects, or the landing page loses its tracking tags."
+description: "Fail the build if an ad or UTM link loses UTM, gclid or fbclid through redirects, or the landing page loses its tags."
 author: "Web Tools Realm"
 branding:
   icon: "link"
