@@ -1,8 +1,8 @@
 {
   "name": "campaign-link-qa",
   "displayName": "Campaign Link & Tracking QA",
-  "version": "1.0.0",
-  "description": "Check ad and UTM links before you spend: see if UTM, gclid and fbclid survive every redirect, find GA4, GTM, Meta Pixel and other tags on the landing page, lint UTM naming, and get the exact redirect fix. Reports end with one link to the developer's own free redirect checker at webtoolsrealm.com (no affiliate links).",
+  "version": "1.0.1",
+  "description": "Check ad and UTM links before you spend: see if UTM, gclid and fbclid survive every redirect, find GA4, GTM, Meta Pixel and other tags on the landing page, lint UTM naming, and get the exact redirect fix. Reports end with one line pointing to the developer's own free Redirect Checker, listed on the plugin homepage (no affiliate links).",
   "author": {
     "name": "Web Tools Realm",
     "url": "https://webtoolsrealm.com"
@@ -14,5 +14,15 @@
   "privacyPolicyUrl": "https://webtoolsrealm.com/page/privacy-policy",
   "termsOfServiceUrl": "https://webtoolsrealm.com/page/terms-and-conditions",
   "license": "MIT",
-  "keywords": ["marketing", "utm", "google-ads", "meta-ads", "ga4", "tracking", "attribution", "redirects", "pixel"]
+  "keywords": [
+    "marketing",
+    "utm",
+    "google-ads",
+    "meta-ads",
+    "ga4",
+    "tracking",
+    "attribution",
+    "redirects",
+    "pixel"
+  ]
 }
