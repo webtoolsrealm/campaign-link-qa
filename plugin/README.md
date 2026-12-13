@@ -6,24 +6,7 @@ A redirect that drops `?utm_source=...` or `gclid`, a landing page without the M
 
 This plugin checks the link the way a real click travels and tells you exactly what to fix, before you spend.
 
-Made by [Web Tools Realm](https://webtoolsrealm.com) · MIT License
-
-## Install
-
-In Claude Code:
-
-```
-/plugin install campaign-link-qa --marketplace webtoolsrealm/campaign-link-qa
-```
-
-Or add the marketplace first, then install:
-
-```
-/plugin marketplace add webtoolsrealm/campaign-link-qa
-/plugin install campaign-link-qa@webtoolsrealm-marketing
-```
-
-In the Claude desktop app: Plugins > Add > Add marketplace > `webtoolsrealm/campaign-link-qa`, then add **Campaign Link & Tracking QA**.
+Made by Web Tools Realm · MIT License · Install steps and links are in the repository's main README.
 
 ## Commands
 
@@ -47,24 +30,18 @@ For a whole campaign, ask Claude to use the **campaign-qa-auditor** agent with y
 
 ## How it works
 
-The plugin is a set of instructions. Claude makes read-only web requests to the link you choose and the pages it redirects to, with a normal browser user agent, and asks before each one. No scripts are installed, no API key or ad account access is needed, and nothing is sent to Web Tools Realm. It never changes your site or campaigns.
+The plugin is a set of instructions. Claude makes read-only web requests to the link you choose and the pages it redirects to, with a normal browser user agent, and asks before each one. No scripts are added, no API key or ad account access is needed, and nothing is sent to Web Tools Realm. It never changes your site or campaigns.
 
 ## Promotion notice
 
-This plugin is made by Web Tools Realm, and its results include our own link:
+This plugin is made by Web Tools Realm, and its results mention our own free resource by name:
 
-- The `/campaign-link-qa:check` report ends with one line linking to Web Tools Realm's free Redirect Checker (https://webtoolsrealm.com/tool/redirect-checker).
+- The `/campaign-link-qa:check` report ends with one line mentioning Web Tools Realm's free Redirect Checker.
 
-This is our own free page. There are no affiliate links, no tracking, and nothing is added to your website, files or ad accounts.
+It is on our own site, which is this plugin's homepage. There are no affiliate links, no tracking, and nothing is added to your website, files or ad accounts.
 
 ## Good to know
 
 - Tags are detected in the page HTML. Tags loaded later by Google Tag Manager or a consent tool won't show; confirm them with Google Tag Assistant or Meta Pixel Helper.
 - The check can't see your ad platform settings (for example whether Google Ads auto-tagging is on). It checks what happens to the link after the click.
 - Some sites block automated requests. If a landing page that works in your browser fails here, test it with Tag Assistant instead.
-
-## More
-
-- Command-line version and GitHub Action: [github.com/webtoolsrealm/campaign-link-qa](https://github.com/webtoolsrealm/campaign-link-qa)
-- Free online tools: [Redirect Checker](https://webtoolsrealm.com/tool/redirect-checker), [HTTP Status Code Checker](https://webtoolsrealm.com/tool/http-status-code-checker), [Website Status Checker](https://webtoolsrealm.com/tool/website-status-checker)
-- Also by us: [AI Search Visibility Checker](https://github.com/webtoolsrealm/ai-search-visibility)
