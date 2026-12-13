@@ -10,7 +10,7 @@
       "name": "campaign-link-qa",
       "source": "./plugin",
       "description": "Check ad and UTM links before you spend: parameter survival through redirects, landing page tags, UTM naming.",
-      "version": "1.0.0"
+      "version": "1.0.1"
     }
   ]
 }
