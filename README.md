@@ -1,4 +1,5 @@
 # Campaign Link & Tracking QA
+
 > ✅ **Now available in the official Claude plugin directory.** [Add Campaign Link & Tracking QA to Claude](https://claude.ai/customize/plugins/id/97e00817-da07-45db-b799-4f11f5dfe020%40anthropic-plugin-directory?via=directory)
 
 [![GitHub Marketplace](https://img.shields.io/badge/Marketplace-Campaign%20Link%20%26%20Tracking%20QA-blue?logo=github)](https://github.com/marketplace/actions/campaign-link-tracking-qa)
@@ -54,6 +55,10 @@ Full sample: [examples/sample-report.md](examples/sample-report.md)
 ---
 
 ## 1. Use it in Claude
+
+**Easiest:** add it from the [official Claude plugin directory](https://claude.ai/customize/plugins/id/97e00817-da07-45db-b799-4f11f5dfe020%40anthropic-plugin-directory?via=directory). It works in Claude Code, Cowork and the Claude apps.
+
+**Or in Claude Code:**
 
 ```
 /plugin install campaign-link-qa --marketplace webtoolsrealm/campaign-link-qa
@@ -132,6 +137,7 @@ Starts at 100.
 - [Website Status Checker](https://webtoolsrealm.com/tool/website-status-checker)
 - [AI Search Visibility Checker](https://github.com/webtoolsrealm/ai-search-visibility)
 - [SEO Toolkit for Claude Code](https://github.com/webtoolsrealm/seo-toolkit)
+- [All WebTools Realm plugins & open-source tools](https://webtoolsrealm.com/page/open-source)
 
 ## Contributing
 
