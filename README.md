@@ -1,4 +1,5 @@
 # Campaign Link & Tracking QA
+> ✅ **Now available in the official Claude plugin directory.** [Add Campaign Link & Tracking QA to Claude](https://claude.ai/customize/plugins/id/97e00817-da07-45db-b799-4f11f5dfe020%40anthropic-plugin-directory?via=directory)
 
 [![GitHub Marketplace](https://img.shields.io/badge/Marketplace-Campaign%20Link%20%26%20Tracking%20QA-blue?logo=github)](https://github.com/marketplace/actions/campaign-link-tracking-qa)
 
